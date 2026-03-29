@@ -1,0 +1,9 @@
+{
+  "name": "zam-private-team",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A ZAM team instance — team policies, beliefs, goals, and member tracking.",
+  "dependencies": {
+    "zam-core": "^0.3.0"
+  }
+}

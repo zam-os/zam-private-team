@@ -1,0 +1,20 @@
+# ZAM Private Team Instance Configuration
+# Non-secret values only. This file is git-tracked.
+# IMPORTANT: Instances created from this template are PRIVATE.
+# They contain team-internal data that must never be public.
+
+identity:
+  team_id: ""                # slug for this team, e.g. "devops"
+  type: private-team
+
+employer:
+  url: ""                    # company instance, e.g. "github:CompanyName/zam-company"
+
+turso:
+  url: ""                    # team Turso DB URL (or shared company DB)
+  db: ""
+
+connectors:
+  ado:
+    org_url: ""              # Azure DevOps org
+    project: ""              # team's ADO project
